@@ -1,0 +1,79 @@
+{
+  "configVersion": 1,
+  "timestamp": 1796826332157,
+  "index": "/ignition-app/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/ignition-app/index.html",
+        "/ignition-app/main-PUXO2IQX.js",
+        "/ignition-app/manifest.webmanifest",
+        "/ignition-app/styles-7DAMBJSU.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/ignition-app/apple-touch-icon.png",
+        "/ignition-app/favicon-32x32.png",
+        "/ignition-app/icons/icon-128x128.png",
+        "/ignition-app/icons/icon-144x144.png",
+        "/ignition-app/icons/icon-152x152.png",
+        "/ignition-app/icons/icon-192x192.png",
+        "/ignition-app/icons/icon-384x384.png",
+        "/ignition-app/icons/icon-512x512.png",
+        "/ignition-app/icons/icon-72x72.png",
+        "/ignition-app/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/ignition-app/apple-touch-icon.png": "fbbc534d0068c8cac3428da3ee9673bccef1bcde",
+    "/ignition-app/favicon-32x32.png": "6986f1c90d3eb631c6bd214280158f64edc2104b",
+    "/ignition-app/icons/icon-128x128.png": "99e65e2e3cf27a92e80dde4e75a72e78555d1e8c",
+    "/ignition-app/icons/icon-144x144.png": "be9412c271a29dce1cdd7b235c2f2a3315e2c4e8",
+    "/ignition-app/icons/icon-152x152.png": "236a879b95c44e232799cc7d3e15df3f487825d6",
+    "/ignition-app/icons/icon-192x192.png": "252b54df13c52b1df7b3f0a0746d9006369ee1be",
+    "/ignition-app/icons/icon-384x384.png": "2908cfcec6b537cc512b0bd062625b9fc77fff01",
+    "/ignition-app/icons/icon-512x512.png": "7156354e5e57c24e5b55ee1d673007e89e9e7c05",
+    "/ignition-app/icons/icon-72x72.png": "0d4a63c17dd5246e209d70542886378cc20698d7",
+    "/ignition-app/icons/icon-96x96.png": "a79f15222cdcb681611dd99f0b4f1127066c6b68",
+    "/ignition-app/index.html": "fad10ec582b76f65363835fc17279b07ff75577b",
+    "/ignition-app/main-PUXO2IQX.js": "990bd3941ff9dd9b8edc3f6e0445af10923541e9",
+    "/ignition-app/manifest.webmanifest": "0844521b22392d75709088a083b61cb45dd748c8",
+    "/ignition-app/styles-7DAMBJSU.css": "fd4a030e572ed082075868a9f11b1f2b5f003520"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
